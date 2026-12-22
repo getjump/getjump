@@ -1,26 +1,29 @@
 ### Pavel Savinov - Senior Backend Engineer (Go)
 
-Belgrade, Serbia (CET) · open to remote roles, B2B contracts and relocation to the Netherlands or Germany ·
-[LinkedIn](https://www.linkedin.com/in/getjump) · [getjump.me](https://getjump.me) · getjump0@gmail.com
+I build and run high-load backend systems in Go. Four years in production at Avito (classifieds, ~50M monthly users), Aviasales (flight search, ~15M) and Uzum (e-commerce logistics).
 
-Four years of production Go on high-volume distributed systems at Avito, Aviasales and Uzum:
-classifieds, flight search and e-commerce logistics with 15-50M monthly users.
+Based in Belgrade (CET). Open to remote roles, B2B contracts and relocation to the Netherlands or Germany.
 
-- Cut search API p99.9 latency from ~5 s to ~500 ms through pprof-driven optimization, caching and request shaping.
-- Took a parcel-sorting system at Uzum from PRD to production in 4 months: domain and PostgreSQL model, Kafka integration via transactional outbox.
-- Kept 20+ promotion microservices at 99.9%+ availability (~3.5k RPS) at Avito.
-- Moved badge logic from mobile and web clients to a config-driven backend: a rollout went from a sprint plus app releases to a 30-minute config change.
+[LinkedIn](https://www.linkedin.com/in/getjump) | [Blog](https://getjump.me) | [CV and experience](https://getjump.me/hire/) | getjump0@gmail.com
 
-**Stack:** Go, PostgreSQL, Kafka, Redis, gRPC, Kubernetes, Prometheus/Grafana, Jaeger.
-I use Claude Code and custom agent harnesses in daily work.
+#### Selected work
 
-#### Selected public work
+- **Uzum:** took a parcel sorting service from product requirements to production at the first sorting center in 4 months. Wrote most of it: domain model, PostgreSQL schema, Kafka integration through a transactional outbox.
+- **Aviasales:** freed ~1 GB of RAM per instance (~30%) across hundreds of instances by fixing memory leaks and retuning caches.
+- **Aviasales:** moved badge logic from the iOS, Android and web clients to backend config. A badge change went from about a sprint plus app releases to a 30-minute config edit.
+- **Avito:** owned SLOs, alerting and timeout fixes for 20+ promotion microservices: 99.9%+ availability at ~3.5k RPS.
+
+**Stack:** Go, PostgreSQL, Kafka, Redis, Kubernetes, Docker, Prometheus, Grafana, Jaeger
+
+#### Personal projects
 
 | Project | What it is |
 |---|---|
-| [pr-review](https://github.com/getjump/pr-review) | An agent skill that reviews a pull request by running it: three builds, one subtraction, then probes for what no test covers |
-| [protondb-game-compatibility-prediction](https://github.com/getjump/protondb-game-compatibility-prediction) | Predicting Linux game compatibility from 350K+ community reports: a two-stage LightGBM cascade, 0.871 F1 ([write-up](https://getjump.me/posts/01-protondb-compatibility-ml-x-claude/)) |
-| [ru-php-the-right-way](https://github.com/getjump/ru-php-the-right-way) | Russian translation of PHP: The Right Way, maintained by the community |
-| [VkApiPHP](https://github.com/getjump/VkApiPHP) | An early PHP library for the VK API (no longer maintained) |
+| [airbag](https://github.com/getjump/airbag) | Go. Sandbox for coding agents: the agent works in a copy-on-write branch of your workspace, and you review the result once. Early v0 |
+| [tachyon](https://github.com/getjump/tachyon) | Rust. LLM inference engine and server for Apple Silicon, with a portable CPU backend. Research-grade |
+| [llm-benches](https://github.com/getjump/llm-benches) | LLM benchmarks with real costs, published at [bench.getjump.me](https://bench.getjump.me) |
+| [pr-review](https://github.com/getjump/pr-review) | Agent skill that reviews a pull request by running the old tests against the new code |
+| [protondb-game-compatibility-prediction](https://github.com/getjump/protondb-game-compatibility-prediction) | Predicts Linux game compatibility from 350K+ community reports, 0.871 F1 ([write-up](https://getjump.me/posts/01-protondb-compatibility-ml-x-claude/)) |
+| [ru-php-the-right-way](https://github.com/getjump/ru-php-the-right-way) | Russian translation of PHP: The Right Way, 390+ stars |
 
-Writing: [getjump.me](https://getjump.me)
+I use Claude Code and custom agent harnesses in daily work.
